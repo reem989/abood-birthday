@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Happy Birthday Abood ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8f3ee;
+overflow-x:hidden;
+color:#4a3f35;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px 20px;
+text-align:center;
+position:relative;
+}
+
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+background-image:
+radial-gradient(white 1px, transparent 1px);
+background-size:40px 40px;
+opacity:0.3;
+animation:moveStars 20s linear infinite;
+}
+
+@keyframes moveStars{
+from{transform:translateY(0);}
+to{transform:translateY(-100px);}
+}
+
+h1{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.subtitle{
+font-size:1.1rem;
+max-width:500px;
+line-height:1.8;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:30px;
+background:#c9a98d;
+color:white;
+font-size:1rem;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.polaroids{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:40px;
+}
+
+.polaroid{
+background:white;
+padding:15px;
+width:250px;
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+transform:rotate(-2deg);
+transition:0.3s;
+}
+
+.polaroid:hover{
+transform:scale(1.03) rotate(1deg);
+}
+
+.polaroid img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.caption{
+margin-top:10px;
+font-size:0.95rem;
+}
+
+.letter{
+max-width:700px;
+background:rgba(255,255,255,0.6);
+padding:30px;
+border-radius:25px;
+line-height:2;
+backdrop-filter:blur(10px);
+font-size:1rem;
+margin-top:20px;
+}
+
+.date-box{
+margin-top:40px;
+padding:25px;
+background:white;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.date{
+font-size:2rem;
+margin-top:10px;
+color:#b68b6d;
+}
+
+.final-heart{
+font-size:5rem;
+animation:heartbeat 1.5s infinite;
+cursor:pointer;
+}
+
+@keyframes heartbeat{
+0%{transform:scale(1);}
+50%{transform:scale(1.1);}
+100%{transform:scale(1);}
+}
+
+.final-text{
+margin-top:20px;
+font-size:2rem;
+max-width:600px;
+display:none;
+}
+
+audio{
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<audio autoplay loop controls>
+<source src="PUT_YOUR_SONG_LINK_HERE.mp3" type="audio/mp3">
+</audio>
+
+<section>
+<h1>Happy Birthday Abood ❤️</h1>
+
+<p class="subtitle">
+open carefully, this contains all my love for you
+</p>
+
+<button onclick="scrollToSection()">open</button>
+</section>
+
+<section id="memories">
+
+<h1>The cutest boy ever :(</h1>
+
+<div class="polaroids">
+
+<div class="polaroid">
+<img src="photo1.jpg">
+<div class="caption">
+look at you :( ❤️
+</div>
+</div>
+
+<div class="polaroid">
+<img src="photo2.jpg">
+<div class="caption">
+how did this little kid become my whole world?
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h1>For You ❤️</h1>
+
+<div class="letter">
+كل عام و انت بالف خير يا اغلى شي بحياتي احسك صرت جزء مني ما ادري شلون اشرح لك و بدون ما ابالغ الحياه معاك وايد احلى و عمري ما راح احب احد مثلك ان شاءالله طول سنين حياتك تكون معاي و كل سنه نكون اقرب لبعض فيها انت مكوه و أنا اكتب لك الكلام داز لي استكر يلوع الجبد شنو فيه المهم بعض المرات اقعد بيني و بين نفسي اقول شلون هذا الانسان خلاني احبه جذي يا ربي عبود وايد احبك و صدقني ما في وحده بدنيا بتحبك مثلي احبك ❤️
+<br><br>
+To the one I love more than anything happy birthday seven months with you felt like a beautiful dream and I’m so grateful for every single day I love the person I am when I’m with you ❤️
+</div>
+
+<div class="date-box">
+<p>the day everything started ❤️</p>
+<div class="date">2025/12/10</div>
+</div>
+
+</section>
+
+<section>
+
+<div class="final-heart" onclick="showMessage()">❤️</div>
+
+<div class="final-text" id="finalMessage">
+Will you stay with me forever ?!
+</div>
+
+</section>
+
+<script>
+function scrollToSection(){
+document.getElementById("memories").scrollIntoView({
+behavior:"smooth"
+});
+}
+
+function showMessage(){
+document.getElementById("finalMessage").style.display="block";
+}
+</script>
+
+</body>
+</html>
